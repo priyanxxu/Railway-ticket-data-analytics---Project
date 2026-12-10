@@ -340,8 +340,3 @@ docker-compose up --build
 - Multi-language localization (Hindi, Bengali, Tamil, Telugu).
 - Webhook dispatchers for WhatsApp and SMS notification gateways.
 - Dynamic Tatkal quota demand-based surge pricing algorithms.
-
----
-
-## License
-Distributed under the MIT License for educational and demonstration purposes.
